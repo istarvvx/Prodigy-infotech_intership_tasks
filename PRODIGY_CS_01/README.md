@@ -18,7 +18,11 @@ This Python program implements the Caesar Cipher algorithm, allowing users to en
 
 example runs : 
 <b>Encryption
+
 <img width="678" height="103" alt="Screenshot 2026-12-10 161101" src="https://github.com/user-attachments/assets/33ee8a4e-6f21-4d7a-8979-b6204f1d2e79" />
 
+
+
 <b>Decryption
+
 <img width="687" height="105" alt="Screenshot 2026-12-10 161109" src="https://github.com/user-attachments/assets/a08e6f09-ee2d-412f-b8e1-ac9c4849ddde" />
