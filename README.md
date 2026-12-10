@@ -76,7 +76,7 @@ Any security testing or experimentation should only be performed in authorized e
 I'm continuously learning and exploring different areas of cybersecurity, with a particular interest in Vulnerability Assessment and Penetration Testing (VAPT), Offensive Security, and Network Security.
 
 - **GitHub:** [istarvvx](https://github.com/istarvvx)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/aryan-bhoir)
+- **LinkedIn:** [Aryan](https://linkedin.com/in/aryan-bhoir)
 
 ---
 
