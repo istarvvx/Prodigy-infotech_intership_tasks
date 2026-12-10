@@ -80,7 +80,7 @@ I'm continuously learning and exploring different areas of cybersecurity, with a
 
 ---
 
-#Offer Letter
+## Offer Letter
 
 
 <img width="596" height="850" alt="Screenshot 2026-12-10 163616" src="https://github.com/user-attachments/assets/6dc5a728-d4b5-44cc-85b5-7d47aa4fc5eb" />
