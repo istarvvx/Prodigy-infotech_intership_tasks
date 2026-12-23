@@ -16,7 +16,8 @@ The primary objective of this internship is to strengthen my practical cybersecu
 | Domain | Cybersecurity |
 | Position | Cybersecurity Intern |
 | Start Date | 15th November 2026 |
-| Internship Status | Ongoing |
+| End Date | 20th December 2026 |
+| Internship Status | Completed |
 
 ## 🎯 Internship Objectives
 
@@ -82,12 +83,21 @@ I'm continuously learning and exploring different areas of cybersecurity, with a
 
 ## Offer Letter
 
-
 <img width="596" height="850" alt="Screenshot 2026-12-10 163616" src="https://github.com/user-attachments/assets/6dc5a728-d4b5-44cc-85b5-7d47aa4fc5eb" />
 
+---
 
+## Completion Certificate 
 
+<img width="2523" height="1785" alt="Certificate_1" src="https://github.com/user-attachments/assets/afda7161-ca35-49d3-914b-a36e8ad2beff" />
 
+---
+
+## Letter of recommendation
+
+<img width="1788" height="2526" alt="Letter of Recommendation_1" src="https://github.com/user-attachments/assets/edee6dbc-c849-448e-8a8f-ef17c8cd017c" />
+
+---
 
 ⭐ If you find this repository interesting, feel free to explore the projects and follow my cybersecurity learning journey!
 
