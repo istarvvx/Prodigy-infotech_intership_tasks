@@ -61,8 +61,8 @@ Through these projects, I aim to develop a deeper understanding of:
 | Activity | Status |
 |---|---|
 | Internship Commencement | Completed |
-| Project Assignments | In Progress |
-| Practical Implementation | In Progress |
+| Project Assignments | Completed |
+| Practical Implementation | Completed |
 | Documentation | Ongoing |
 
 ## ⚠️ Disclaimer
